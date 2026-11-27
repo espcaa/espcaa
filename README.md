@@ -1,8 +1,8 @@
 hi!
 i'm alice, a french student and a hobbyist programmer/maker. i love making random stuff with code (more recently electronics too) and trying to get better at it! \
 \
-the last repo i worked on was espcaa/sablier and my last commit was [bbab5da](https://github.com/espcaa/sablier/commit/bbab5da2ff0e9bfea99c1600a328382742dad563) \
-_yesterday, i spent 2min coding!_ \
+the last repo i worked on was espcaa/sablier and my last commit was [126a566](https://github.com/espcaa/sablier/commit/126a566351ce777f3c66a32e1561d5a59c7360bc) \
+_yesterday, i spent 13min coding!_ \
 \
 here are some of the more interesting projects i worked on recently:
 
@@ -38,4 +38,4 @@ random stats (all time data): \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\ &nbsp;&nbsp;|\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|\
 \
-_this was updated on 26 Nov 2026 at 06:16 UTC_
+_this was updated on 27 Nov 2026 at 06:05 UTC_
