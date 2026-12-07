@@ -2,7 +2,7 @@ hi!
 i'm alice, a french student and a hobbyist programmer/maker. i love making random stuff with code (more recently electronics too) and trying to get better at it! \
 \
 the last repo i worked on was espcaa/sablier and my last commit was [f74fbf9](https://github.com/espcaa/sablier/commit/f74fbf9b8d6b61803067e9dc558ce70040698732) \
-_yesterday, i spent 12min coding!_ \
+_yesterday, i spent 2min coding!_ \
 \
 here are some of the more interesting projects i worked on recently:
 
@@ -18,7 +18,7 @@ random stats (all time data): \
 
 ```
 ↳ GDScript3  [████████████████████] 278h
-↳ Go         [█████████████░░░░░░░] 182h
+↳ Go         [█████████████░░░░░░░] 183h
 ↳ TypeScript [███████████░░░░░░░░░] 157h
 ↳ GDScript   [███████████░░░░░░░░░] 146h
 ↳ Scene      [██████░░░░░░░░░░░░░░] 79h
@@ -38,4 +38,4 @@ random stats (all time data): \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\ &nbsp;&nbsp;|\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|\
 \
-_this was updated on 06 Dec 2026 at 05:11 UTC_
+_this was updated on 07 Dec 2026 at 05:36 UTC_
