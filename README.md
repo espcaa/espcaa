@@ -1,8 +1,8 @@
 hi!
 i'm alice, a french student and a hobbyist programmer/maker. i love making random stuff with code (more recently electronics too) and trying to get better at it! \
 \
-the last repo i worked on was espcaa/sablier and my last commit was [f74fbf9](https://github.com/espcaa/sablier/commit/f74fbf9b8d6b61803067e9dc558ce70040698732) \
-_yesterday, i spent 33min coding!_ \
+the last repo i worked on was espcaa/wall-breakers and my last commit was [9aa302e](https://github.com/espcaa/wall-breakers/commit/9aa302ec9639b5eb11dbb9cc62b97005d88c5877) \
+_yesterday, i spent 1h15 coding!_ \
 \
 here are some of the more interesting projects i worked on recently:
 
@@ -18,14 +18,14 @@ random stats (all time data): \
 
 ```
 ↳ GDScript3  [████████████████████] 278h
-↳ Go         [█████████████░░░░░░░] 183h
+↳ Go         [█████████████░░░░░░░] 185h
 ↳ TypeScript [███████████░░░░░░░░░] 157h
 ↳ GDScript   [███████████░░░░░░░░░] 146h
 ↳ Scene      [██████░░░░░░░░░░░░░░] 79h
 ↳ Kotlin     [████░░░░░░░░░░░░░░░░] 61h
 ↳ CSS        [████░░░░░░░░░░░░░░░░] 52h
 ↳ Astro      [████░░░░░░░░░░░░░░░░] 52h
-↳ JavaScript [████░░░░░░░░░░░░░░░░] 51h
+↳ JavaScript [████░░░░░░░░░░░░░░░░] 52h
 ↳ Other      [██░░░░░░░░░░░░░░░░░░] 30h
 ```
 
@@ -38,4 +38,4 @@ random stats (all time data): \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\ &nbsp;&nbsp;|\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|\
 \
-_this was updated on 14 Dec 2026 at 11:53 UTC_
+_this was updated on 16 Dec 2026 at 10:44 UTC_
