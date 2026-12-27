@@ -1,8 +1,8 @@
 hi!
 i'm alice, a french student and a hobbyist programmer/maker. i love making random stuff with code (more recently electronics too) and trying to get better at it! \
 \
-the last repo i worked on was hackclub/hackrail and my last commit was [b79d367](https://github.com/hackclub/hackrail/commit/b79d367ab8b94c35d46639e023d3b566d3319e31) \
-_yesterday, i spent 8min coding!_ \
+the last repo i worked on was espcaa/wakatime-aseprite and my last commit was [3b50bca](https://github.com/espcaa/wakatime-aseprite/commit/3b50bcacd6a8c813fbe46b1d6880ff4376168326) \
+_yesterday, i spent 1min coding!_ \
 \
 here are some of the more interesting projects i worked on recently:
 
@@ -38,4 +38,4 @@ random stats (all time data): \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\ &nbsp;&nbsp;|\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|\
 \
-_this was updated on 26 Dec 2026 at 04:03 UTC_
+_this was updated on 27 Dec 2026 at 03:46 UTC_
