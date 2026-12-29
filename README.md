@@ -1,8 +1,8 @@
 hi!
 i'm alice, a french student and a hobbyist programmer/maker. i love making random stuff with code (more recently electronics too) and trying to get better at it! \
 \
-the last repo i worked on was espcaa/colombe and my last commit was [6fbfc94](https://github.com/espcaa/colombe/commit/6fbfc94defe4018a592b8e2a9686739b90f38cb1) \
-_yesterday, i spent 3h55 coding!_ \
+the last repo i worked on was espcaa/wakatime-aseprite and my last commit was [5d829fc](https://github.com/espcaa/wakatime-aseprite/commit/5d829fc215f30908d9fe034d610b3b8683bd3fa2) \
+_yesterday, i spent 2h36 coding!_ \
 \
 here are some of the more interesting projects i worked on recently:
 
@@ -18,15 +18,15 @@ random stats (all time data): \
 
 ```
 ↳ GDScript3  [████████████████████] 278h
-↳ Go         [██████████████░░░░░░] 188h
+↳ Go         [██████████████░░░░░░] 189h
 ↳ TypeScript [███████████░░░░░░░░░] 157h
 ↳ GDScript   [███████████░░░░░░░░░] 146h
 ↳ Scene      [██████░░░░░░░░░░░░░░] 79h
 ↳ Kotlin     [████░░░░░░░░░░░░░░░░] 61h
-↳ CSS        [████░░░░░░░░░░░░░░░░] 54h
-↳ Astro      [████░░░░░░░░░░░░░░░░] 52h
+↳ CSS        [████░░░░░░░░░░░░░░░░] 55h
 ↳ JavaScript [████░░░░░░░░░░░░░░░░] 52h
-↳ Other      [███░░░░░░░░░░░░░░░░░] 43h
+↳ Astro      [████░░░░░░░░░░░░░░░░] 52h
+↳ Other      [███░░░░░░░░░░░░░░░░░] 44h
 ```
 
 -°-
@@ -38,4 +38,4 @@ random stats (all time data): \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\ &nbsp;&nbsp;|\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|\
 \
-_this was updated on 28 Dec 2026 at 04:10 UTC_
+_this was updated on 29 Dec 2026 at 05:30 UTC_
