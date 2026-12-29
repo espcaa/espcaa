@@ -1,8 +1,7 @@
-hi!
+hi!\
 i'm alice, a french student and hobbyist programmer/maker. i love making random stuff with code (and more recently, electronics too) and trying to get better at it! \
 \
 the last repo i worked on was espcaa/wakatime-aseprite and my last commit was [5d829fc](https://github.com/espcaa/wakatime-aseprite/commit/5d829fc215f30908d9fe034d610b3b8683bd3fa2) \
-\
 _yesterday, i spent 2h36 coding!_ \
 \
 here are some of the more interesting projects i've worked on recently:
@@ -40,4 +39,4 @@ random stats (all time data): \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\ &nbsp;&nbsp;|\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|\
 \
-_last updated on 29 Dec 2026 at 13:10 UTC_
+_last updated on 29 Dec 2026 at 13:14 UTC_
