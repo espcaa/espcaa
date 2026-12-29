@@ -4,6 +4,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"html/template"
+	"io"
 	"log"
 	"net/http"
 	"os"
@@ -82,6 +83,10 @@ func main() {
 	var slackID = os.Getenv("SLACK_ID")
 	var githubUsername = os.Getenv("GITHUB_USERNAME")
 
+	if slackID == "" || githubUsername == "" {
+		log.Fatal("SLACK_ID and GITHUB_USERNAME must be set (or put them in .env and run with the \"local\" argument)")
+	}
+
 	// fetch github data
 
 	respGitHub, err := http.Get("https://api.github.com/users/" + githubUsername + "/events/public")
@@ -89,6 +94,7 @@ func main() {
 		log.Fatal(err)
 	}
 	defer respGitHub.Body.Close()
+	checkStatus(respGitHub)
 
 	var events []GitHubEvent
 	if err := json.NewDecoder(respGitHub.Body).Decode(&events); err != nil {
@@ -120,6 +126,7 @@ func main() {
 		panic(err)
 	}
 	defer respDaily.Body.Close()
+	checkStatus(respDaily)
 
 	var dailyStats HackatimeStats
 	if err := json.NewDecoder(respDaily.Body).Decode(&dailyStats); err != nil {
@@ -132,6 +139,7 @@ func main() {
 		panic(err)
 	}
 	defer respAllTime.Body.Close()
+	checkStatus(respAllTime)
 
 	var allTimeStats HackatimeStats
 	if err := json.NewDecoder(respAllTime.Body).Decode(&allTimeStats); err != nil {
@@ -166,6 +174,13 @@ func main() {
 	// Execute the template
 	if err := tmpl.Execute(f, params); err != nil {
 		log.Fatal("Error executing template: ", err)
+	}
+}
+
+func checkStatus(resp *http.Response) {
+	if resp.StatusCode != http.StatusOK {
+		body, _ := io.ReadAll(io.LimitReader(resp.Body, 500))
+		log.Fatalf("%s returned %s: %s", resp.Request.URL, resp.Status, body)
 	}
 }
 

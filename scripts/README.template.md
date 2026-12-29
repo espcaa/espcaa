@@ -6,10 +6,11 @@ _yesterday, i spent {{.HoursWorked}} coding!_ \
 \
 here are some of the more interesting projects i worked on recently:
 
-- [openvelov](github.com/espcaa/openvelov) - a reverse engineered client for my city's bike sharing system!
-- [mp3-player](github.com/espcaa/mp3-player) - a quite complex music playback device designed for everyday use.
-- [spaceship-tui](github.com/espcaa/spaceship-tui) - a simple tui to manage your spaceship domains's dns records!
-- [clickydevboard](github.com/espcaa/clickydevboard) - rp2350 based devboard with a twist: mechanical switches directly on the board!
+- [openvelov](https://github.com/espcaa/openvelov) - a reverse engineered client for my city's bike sharing system!
+- [mp3-player](https://github.com/espcaa/mp3-player) - a quite complex music playback device designed for everyday use.
+- [spaceship-tui](https://github.com/espcaa/spaceship-tui) - a simple tui to manage your spaceship domains's dns records!
+- [clickydevboard](https://github.com/espcaa/clickydevboard) - rp2350 based devboard with a twist: mechanical switches directly on the board!
+- [colombe](https://github.com/espcaa/colombe) - a simple, modern and fast experimental webmail written in go
 
 \
 random stats (all time data): \

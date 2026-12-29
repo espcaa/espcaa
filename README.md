@@ -6,10 +6,11 @@ _yesterday, i spent 2h36 coding!_ \
 \
 here are some of the more interesting projects i worked on recently:
 
-- [openvelov](github.com/espcaa/openvelov) - a reverse engineered client for my city's bike sharing system!
-- [mp3-player](github.com/espcaa/mp3-player) - a quite complex music playback device designed for everyday use.
-- [spaceship-tui](github.com/espcaa/spaceship-tui) - a simple tui to manage your spaceship domains's dns records!
-- [clickydevboard](github.com/espcaa/clickydevboard) - rp2350 based devboard with a twist: mechanical switches directly on the board!
+- [openvelov](https://github.com/espcaa/openvelov) - a reverse engineered client for my city's bike sharing system!
+- [mp3-player](https://github.com/espcaa/mp3-player) - a quite complex music playback device designed for everyday use.
+- [spaceship-tui](https://github.com/espcaa/spaceship-tui) - a simple tui to manage your spaceship domains's dns records!
+- [clickydevboard](https://github.com/espcaa/clickydevboard) - rp2350 based devboard with a twist: mechanical switches directly on the board!
+- [colombe](https://github.com/espcaa/colombe) - a simple, modern and fast experimental webmail written in go
 
 \
 random stats (all time data): \
@@ -18,13 +19,13 @@ random stats (all time data): \
 
 ```
 ↳ GDScript3  [████████████████████] 278h
-↳ Go         [██████████████░░░░░░] 189h
+↳ Go         [██████████████░░░░░░] 190h
 ↳ TypeScript [███████████░░░░░░░░░] 157h
 ↳ GDScript   [███████████░░░░░░░░░] 146h
 ↳ Scene      [██████░░░░░░░░░░░░░░] 79h
 ↳ Kotlin     [████░░░░░░░░░░░░░░░░] 61h
 ↳ CSS        [████░░░░░░░░░░░░░░░░] 55h
-↳ JavaScript [████░░░░░░░░░░░░░░░░] 52h
+↳ JavaScript [████░░░░░░░░░░░░░░░░] 53h
 ↳ Astro      [████░░░░░░░░░░░░░░░░] 52h
 ↳ Other      [███░░░░░░░░░░░░░░░░░] 44h
 ```
@@ -38,4 +39,4 @@ random stats (all time data): \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\ &nbsp;&nbsp;|\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|\
 \
-_this was updated on 29 Dec 2026 at 05:30 UTC_
+_this was updated on 29 Dec 2026 at 11:48 CET_
