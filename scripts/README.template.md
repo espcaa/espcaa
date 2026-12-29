@@ -1,8 +1,7 @@
-hi!
+hi!\
 i'm alice, a french student and hobbyist programmer/maker. i love making random stuff with code (and more recently, electronics too) and trying to get better at it! \
 \
 the last repo i worked on was {{.LastRepo}} and my last commit was {{.LastCommit}} \
-\
 _yesterday, i spent {{.HoursWorked}} coding!_ \
 \
 here are some of the more interesting projects i've worked on recently:
