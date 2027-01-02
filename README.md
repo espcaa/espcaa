@@ -2,7 +2,7 @@ hi!\
 i'm alice, a french student and hobbyist programmer/maker. i love making random stuff with code (and more recently, electronics too) and trying to get better at it! \
 \
 the last repo i worked on was espcaa/colombe and my last commit was [435edf4](https://github.com/espcaa/colombe/commit/435edf46b54028e69fbdfd24dfef6c1def14c30c) \
-_yesterday, i spent 0s coding!_ \
+_yesterday, i spent 2h16 coding!_ \
 \
 here are some of the more interesting projects i've worked on recently:
 
@@ -24,7 +24,7 @@ random stats (all time data): \
 ↳ TSX        [████████░░░░░░░░░░░░] 117h
 ↳ Scene      [██████░░░░░░░░░░░░░░] 79h
 ↳ Kotlin     [████░░░░░░░░░░░░░░░░] 61h
-↳ TypeScript [████░░░░░░░░░░░░░░░░] 57h
+↳ TypeScript [████░░░░░░░░░░░░░░░░] 58h
 ↳ CSS        [████░░░░░░░░░░░░░░░░] 56h
 ↳ JavaScript [████░░░░░░░░░░░░░░░░] 53h
 ↳ Astro      [████░░░░░░░░░░░░░░░░] 52h
@@ -39,4 +39,4 @@ random stats (all time data): \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\ &nbsp;&nbsp;|\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|\
 \
-_last updated on 01 Jan 2027 at 04:53 UTC_
+_last updated on 02 Jan 2027 at 04:23 UTC_
